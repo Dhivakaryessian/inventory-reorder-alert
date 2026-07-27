@@ -1,0 +1,5 @@
+Item ID,Item Name,Current Stock,Reorder Level,Supplier,Recommended Order
+102,Mouse,8,20,Logitech,13
+103,Keyboard,5,10,HP,6
+106,Printer,3,5,Canon,3
+108,Webcam,2,8,Logitech,7

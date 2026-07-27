@@ -1,0 +1,9 @@
+Item ID,Item Name,Current Stock,Reorder Level,Supplier
+101,Laptop,15,10,Dell
+102,Mouse,8,20,Logitech
+103,Keyboard,5,10,HP
+104,Monitor,12,10,Samsung
+105,USB Cable,30,25,Anker
+106,Printer,3,5,Canon
+107,Headphones,18,15,Sony
+108,Webcam,2,8,Logitech
